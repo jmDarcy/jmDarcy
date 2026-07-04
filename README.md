@@ -54,5 +54,4 @@ Data mining project for binary passenger-satisfaction classification. It compare
 - Website: [jakubmikolajczak.pl](https://jakubmikolajczak.pl/)
 - LinkedIn: [Jakub Mikolajczak](https://www.linkedin.com/in/jakub-miko%C5%82ajczak-913b5a1a1/)
 - GitHub: [jmDarcy](https://github.com/jmDarcy)
-- CV: `[add CV link]`
-- Email: `[add email address]`
+- Email: jakob.mikolajczak@gmail.com
