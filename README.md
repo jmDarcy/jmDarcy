@@ -40,12 +40,12 @@ Data mining project for binary passenger-satisfaction classification. It compare
 
 **Languages and analytics:** Python, R, SQL, MATLAB, SAS, VBA, Markdown, LaTeX, Typst  
 **Python stack:** pandas, NumPy, scikit-learn, statsmodels, lifelines, PySpark, FastAPI  
-**Actuarial and finance:** Prophet, Retirement Studio, Excel/VBA, GARCH, MS-GARCH, VaR, ES, HGB/IFRS  
-**Methods:** GLM, logistic regression, Bayesian modelling, survival analysis, Cox models, AFT models, credit scoring, optimisation, Monte Carlo simulation, stream processing
+**Actuarial and finance:** Prophet, Retirement Studio, Excel/VBA, HGB/IFRS
+**Methods:** GLM, logistic and linear regression, classical machine learning, explainable AI, Bayesian modelling, survival analysis, credit scoring, optimisation, Monte Carlo simulation
 
 ## Current Focus
 
-- Prophet-based actuarial model testing and validation in life insurance.
+- Prophet-based actuarial model testing and validation in health insurance.
 - MSc studies in Advanced Analytics - Big Data and Machine Learning at SGH Warsaw School of Economics.
 - Organising a public portfolio around actuarial analytics, econometrics and quantitative risk modelling.
 
