@@ -1,57 +1,50 @@
-# Jakub Mikolajczak
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg">
+  <img src="assets/banner.svg" width="100%" alt="Jakub Mikołajczak. An aspiring actuary and mathematical economist.">
+</picture>
 
-**Actuarial Analyst | Econometrician | Quantitative Risk Modeller**
+<p align="center">
+  <a href="https://jakubmikolajczak.pl/"><img src="assets/plate-website.svg" height="40" alt="Website"></a>
+  <a href="https://jakubmikolajczak.pl/Research/"><img src="assets/plate-research.svg" height="40" alt="Research"></a>
+  <a href="https://jakubmikolajczak.pl/Notatki/"><img src="assets/plate-lecture-notes.svg" height="40" alt="Lecture notes"></a>
+  <a href="https://jakubmikolajczak.pl/CV/"><img src="assets/plate-cv.svg" height="40" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/jakub-miko%C5%82ajczak-913b5a1a1/"><img src="assets/plate-linkedin.svg" height="40" alt="LinkedIn"></a>
+</p>
 
-I work at the intersection of actuarial modelling, econometrics, financial risk and applied data analysis. My current professional focus is life-insurance model testing and validation, with prior actuarial consulting experience in pension and employee-benefit valuations under HGB/IFRS.
+I am an actuarial consultant in life and health insurance, based in Warsaw. I am also completing two master's degrees: Advanced Analytics – Big Data at SGH Warsaw School of Economics, and Informatics and Econometrics, with a specialisation in actuarial mathematics, at the University of Warsaw.
 
-My GitHub portfolio is built around quantitative projects in insurance analytics, financial econometrics, survival analysis, Bayesian modelling, portfolio optimisation and machine learning. The repositories are primarily academic or analytical projects, with emphasis on reproducible workflows, transparent modelling assumptions and careful validation.
+What interests me most is stochastic modelling and its use in actuarial mathematics, financial mathematics and economic theory. I like to know not only whether a model works, but why it works, what it assumes and when it stops being reliable.
 
-## Main Areas
+## Current work
 
-- Actuarial modelling: life insurance, cash-flow projections, Prophet workflows, pension valuations, KNF actuarial exam progress.
-- Financial and insurance risk: GARCH and Markov-switching GARCH models, VaR, Expected Shortfall, backtesting, telematics insurance.
-- Statistical modelling: survival analysis, Bayesian regression, credit scoring, classification, model diagnostics.
-- Optimisation and simulation: Markowitz portfolio optimisation, cardinality constraints, metaheuristics, Monte Carlo simulation.
-- Data engineering for analytics: Kafka, Spark Structured Streaming, FastAPI, reproducible Python/R notebooks.
+- **Master's thesis in Lean 4.** I am working towards a machine-checked proof that a stochastic investment game has exactly one Nash equilibrium when investors care about their results relative to each other.
+- **Research assistant at SGH.** I study computer-assisted proofs in social choice theory, in particular how a result verified by computer for small cases can be extended to a general theorem.
+- **Actuarial practice.** I work on cash-flow models in Prophet and on reporting tools for IFRS 17, and I am taking the Polish actuarial licensing exams (KNF).
 
-## Selected Projects
+## Selected projects
 
-### [Telematics Insurance Real-Time Analytics](https://github.com/jmDarcy/telematics_insurance_project)
+| Project | Question | Methods |
+| :-- | :-- | :-- |
+| [**Risk of mutual fund portfolios**](https://github.com/jmDarcy/bachelor-thesis-MS-GARCH)<br>Bachelor's thesis · R | How well do GARCH and regime-switching models measure the risk of Polish mutual funds? | GARCH, MS-GARCH, VaR, Expected Shortfall, backtesting |
+| [**Telematics motor insurance**](https://github.com/jmDarcy/telematics_insurance_project)<br>Python | How can driving data that arrives in real time feed a premium model? | Poisson GLM, Kafka, Spark, FastAPI |
+| [**Portfolios with few assets**](https://github.com/jmDarcy/markowitz-cardinality-metaheuristics)<br>Joint project · Python | How do you optimise a Markowitz portfolio when the number of assets is limited? | Simulated annealing, genetic algorithm, particle swarm, Monte Carlo |
+| [**Survival with heart failure**](https://github.com/jmDarcy/survival-analysis-heart-failure)<br>Joint project · Python | Which clinical factors go with shorter survival, and do the model's assumptions hold? | Kaplan–Meier, AFT, Cox, Bayesian Weibull |
+| [**Bayesian models of high income**](https://github.com/jmDarcy/simple-bayesian-models)<br>R | Which characteristics go with earning more than USD 50,000 a year? | Bayesian linear and logistic regression, Stan |
+| [**Airline passenger satisfaction**](https://github.com/jmDarcy/data-mining-airline-satisfaction)<br>Joint project · Python | Which parts of a journey best predict a satisfied passenger? | Logistic regression, random forest, gradient boosting, neural network |
 
-Course-oriented usage-based insurance project using synthetic telematics events, Kafka, Spark Structured Streaming and an interpretable Poisson GLM with exposure offset. The project separates periodic technical premium scoring from real-time operational decisions such as safety nudges and driver-status checks.
+Reports and slides for most of these, largely in Polish, are on my [Academic projects](https://jakubmikolajczak.pl/academic-projects/) page.
 
-### [Markowitz Cardinality Metaheuristics](https://github.com/jmDarcy/markowitz-cardinality-metaheuristics)
+## Mathematics to explore
 
-Academic optimisation project for the Markowitz portfolio problem with a cardinality constraint. It compares Simulated Annealing, Genetic Algorithm and Particle Swarm Optimisation, with portfolio risk evaluated through Monte Carlo scenarios generated from a GARCH(1,1)-based process.
+- **[Interactive Explorations](https://jmdarcy.github.io/interactive-explorations/)** is a gallery of small demonstrations that run in the browser. The first one shows the [central limit theorem](https://jmdarcy.github.io/interactive-explorations/applets/central-limit-theorem/) at work; more are in preparation.
+- **[Lecture notes](https://jakubmikolajczak.pl/Notatki/)** are my own notes, laid out as an illustrated map of disciplines. The [code behind the design](https://github.com/jmDarcy/Strona_Wordpress) is public.
 
-### [Survival Analysis of Heart Failure Records](https://github.com/jmDarcy/survival-analysis-heart-failure)
+## Tools
 
-Survival analysis project using clinical heart-failure records with right-censored observations. It combines Kaplan-Meier and Nelson-Aalen estimators, AFT models, a demonstrative Bayesian Weibull model, Cox proportional hazards modelling and Schoenfeld-residual diagnostics.
+**Programming:** Python, R, SQL, MATLAB, and Lean 4, which I have been learning since October 2026<br>
+**Actuarial:** Prophet, Excel and VBA<br>
+**Writing:** LaTeX, Typst
 
-### [Simple Bayesian Models](https://github.com/jmDarcy/simple-bayesian-models)
+## Contact
 
-Bayesian modelling workspace based on the Adult Census Income dataset. It compares a Bayesian linear probability model with Bayesian logistic regression for modelling the probability of income above USD 50,000.
-
-### [Airline Passenger Satisfaction Classification](https://github.com/jmDarcy/data-mining-airline-satisfaction)
-
-Data mining project for binary passenger-satisfaction classification. It compares logistic regression, random forest, histogram gradient boosting and multilayer perceptron models, with scikit-learn pipelines, model diagnostics, permutation importance and error analysis.
-
-## Tools And Methods
-
-**Languages and analytics:** Python, R, SQL, MATLAB, SAS, VBA, Markdown, LaTeX, Typst  
-**Python stack:** pandas, NumPy, scikit-learn, statsmodels, lifelines, PySpark, FastAPI  
-**Actuarial and finance:** Prophet, Retirement Studio, Excel/VBA, HGB/IFRS
-**Methods:** GLM, logistic and linear regression, classical machine learning, explainable AI, Bayesian modelling, survival analysis, credit scoring, optimisation, Monte Carlo simulation
-
-## Current Focus
-
-- Prophet-based actuarial model testing and validation in health insurance.
-- MSc studies in Advanced Analytics - Big Data and Machine Learning at SGH Warsaw School of Economics.
-- Organising a public portfolio around actuarial analytics, econometrics and quantitative risk modelling.
-
-## Links
-
-- Website: [jakubmikolajczak.pl](https://jakubmikolajczak.pl/)
-- LinkedIn: [Jakub Mikolajczak](https://www.linkedin.com/in/jakub-miko%C5%82ajczak-913b5a1a1/)
-- GitHub: [jmDarcy](https://github.com/jmDarcy)
-- Email: jakob.mikolajczak@gmail.com
+[jakob.mikolajczak@gmail.com](mailto:jakob.mikolajczak@gmail.com) or the [contact page](https://jakubmikolajczak.pl/Contact/) on my website.
